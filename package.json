@@ -1,0 +1,19 @@
+{
+  "name": "benchmarks",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.0.1",
+    "blake2s": "^1.1.0"
+  }
+}
